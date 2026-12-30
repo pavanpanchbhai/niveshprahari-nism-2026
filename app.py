@@ -287,9 +287,6 @@ with tab1:
                     )
         else:
             st.info("Click a preset Indian test case on the left and press **Verify Before You Fund** to see the live triage output.")
-
-
-# === TAB 2: DEEPFAKE MEDIA TRIAGE ===
 with tab2:
     st.subheader("Layer 3: Deepfake & Synthetic Media Pre-Triage (IT Amendment Rules, 2026)")
     st.write(

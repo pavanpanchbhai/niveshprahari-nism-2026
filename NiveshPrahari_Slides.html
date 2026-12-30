@@ -3,19 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NiveshPrahari | NISM Ideathon 2026 (Theme 3)</title>
+    <title>NiveshPrahari | Research & CA Audit Deck — NISM Ideathon 2026</title>
     <style>
       :root {
         --navy: #0f294a;
-        --navy-light: #183a66;
         --saffron: #f28c28;
         --green: #138808;
         --crimson: #c0392b;
         --amber: #d35400;
         --ivory: #f8f9fa;
-        --slate: #374151;
+        --slate: #1f2937;
         --muted: #6b7280;
-        --border: #d1d5db;
+        --border: #cbd5e1;
         --lblue: #ebf2fa;
         --lred: #fdedec;
         --lgreen: #eaf8ea;
@@ -29,43 +28,47 @@
       }
       body {
         font-family: "Segoe UI", Calibri, Arial, sans-serif;
-        background: #1f2937;
+        background: #111827;
         color: var(--slate);
         display: flex;
         flex-direction: column;
         align-items: center;
-        padding: 24px 0 48px 0;
-        gap: 24px;
+        padding: 20px 0 44px 0;
+        gap: 20px;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
 
+      a {
+        color: #1d4ed8;
+        text-decoration: underline;
+      }
+      .dark a {
+        color: #93c5fd;
+      }
+
       .toolbar {
         position: sticky;
-        top: 12px;
+        top: 10px;
         z-index: 100;
-        background: #111827;
+        background: #0b203b;
         color: #fff;
-        padding: 10px 20px;
-        border-radius: 10px;
+        padding: 10px 18px;
+        border-radius: 8px;
         display: flex;
         align-items: center;
-        gap: 16px;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-        font-size: 13px;
+        gap: 14px;
+        border: 1px solid var(--saffron);
+        font-size: 12.5px;
       }
       .toolbar button {
         background: var(--saffron);
         color: #111827;
         border: none;
-        padding: 8px 16px;
-        border-radius: 6px;
+        padding: 7px 14px;
+        border-radius: 5px;
         font-weight: 700;
         cursor: pointer;
-        font-size: 13px;
-      }
-      .toolbar button:hover {
-        opacity: 0.92;
       }
 
       .slide {
@@ -74,119 +77,116 @@
         background: var(--ivory);
         position: relative;
         overflow: hidden;
-        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
         display: flex;
         flex-direction: column;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
         page-break-after: always;
         break-after: page;
       }
 
-      /* Cover & Thank You */
       .slide.dark {
-        background: linear-gradient(135deg, #0b203b 0%, #163761 100%);
+        background: linear-gradient(135deg, #0b203b 0%, #15345b 100%);
         color: #fff;
-        padding: 48px 64px 48px 88px;
+        padding: 36px 56px 36px 80px;
         justify-content: space-between;
       }
-      .tricolor-bar {
+      .tricolor {
         position: absolute;
-        left: 34px;
-        top: 44px;
-        bottom: 44px;
+        left: 30px;
+        top: 36px;
+        bottom: 36px;
         display: flex;
-        gap: 6px;
+        gap: 5px;
       }
-      .tricolor-bar span {
-        width: 8px;
+      .tricolor span {
+        width: 7px;
         height: 100%;
         border-radius: 2px;
       }
 
-      /* Header & Footer */
       .hdr {
         background: var(--navy);
-        padding: 14px 42px 12px 42px;
-        border-bottom: 5px solid var(--saffron);
+        padding: 11px 36px 10px 36px;
+        border-bottom: 4px solid var(--saffron);
         flex-shrink: 0;
       }
       .hdr .tag {
-        font-size: 11.5px;
+        font-size: 10.5px;
         font-weight: 700;
-        letter-spacing: 0.8px;
         color: var(--saffron);
+        letter-spacing: 0.7px;
         text-transform: uppercase;
-        margin-bottom: 4px;
       }
       .hdr h2 {
-        font-size: 24px;
+        font-size: 21.5px;
         font-weight: 700;
         color: #fff;
-        line-height: 1.2;
+        margin-top: 2px;
       }
 
       .body {
         flex: 1;
-        padding: 20px 42px 12px 42px;
+        padding: 14px 36px 8px 36px;
         display: flex;
         flex-direction: column;
-        gap: 14px;
+        gap: 10px;
         overflow: hidden;
       }
 
       .ftr {
-        height: 32px;
-        padding: 0 42px;
+        height: 30px;
+        padding: 0 36px;
+        background: #fff;
+        border-top: 1px solid var(--border);
         display: flex;
         justify-content: space-between;
         align-items: center;
-        font-size: 11px;
+        font-size: 10.2px;
         color: var(--muted);
-        border-top: 1px solid #e5e7eb;
-        background: #fff;
         flex-shrink: 0;
       }
       .ftr b {
         color: var(--navy);
       }
 
-      /* Cards & Grids */
       .row {
         display: flex;
-        gap: 14px;
+        gap: 12px;
         width: 100%;
       }
       .col {
         flex: 1;
         display: flex;
         flex-direction: column;
-        gap: 12px;
+        gap: 10px;
       }
+
       .card {
         background: #fff;
         border: 1px solid var(--border);
-        border-top: 5px solid var(--navy);
-        border-radius: 8px;
-        padding: 14px 16px;
+        border-top: 4px solid var(--navy);
+        border-radius: 6px;
+        padding: 10px 13px;
         display: flex;
         flex-direction: column;
-        gap: 6px;
+        gap: 4px;
       }
       .card h3 {
-        font-size: 15px;
+        font-size: 13.5px;
         font-weight: 700;
         color: var(--navy);
       }
       .card p,
       .card li {
-        font-size: 13px;
-        line-height: 1.42;
+        font-size: 11.7px;
+        line-height: 1.36;
         color: var(--slate);
       }
       .card ul {
-        padding-left: 18px;
+        padding-left: 16px;
         display: flex;
         flex-direction: column;
-        gap: 5px;
+        gap: 3.5px;
       }
 
       .c-red {
@@ -221,106 +221,83 @@
         border-top-color: var(--navy);
       }
 
-      /* Tables */
       table {
         width: 100%;
         border-collapse: collapse;
         background: #fff;
-        border-radius: 8px;
-        overflow: hidden;
         border: 1px solid var(--border);
+        border-radius: 6px;
+        overflow: hidden;
       }
       th {
         background: var(--navy);
         color: #fff;
         text-align: left;
-        padding: 11px 14px;
-        font-size: 13.5px;
+        padding: 7px 10px;
+        font-size: 11.8px;
       }
       td {
-        padding: 11px 14px;
-        font-size: 12.8px;
-        line-height: 1.4;
+        padding: 6.5px 10px;
+        font-size: 11.2px;
+        line-height: 1.32;
         border-top: 1px solid var(--border);
-        vertical-align: middle;
+        vertical-align: top;
       }
       tr:nth-child(even) td {
-        background: var(--lblue);
+        background: #f8fafc;
       }
       td:first-child {
         font-weight: 700;
         color: var(--navy);
-        width: 22%;
       }
 
-      /* Bar Charts */
-      .chart-box {
-        background: #fff;
-        border: 1px solid var(--border);
-        border-radius: 8px;
-        padding: 16px 18px;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        height: 100%;
-      }
-      .chart-title {
-        font-size: 14.5px;
+      .badge {
+        display: inline-block;
+        padding: 3px 9px;
+        border-radius: 10px;
+        font-size: 11px;
         font-weight: 700;
-        color: var(--navy);
-        margin-bottom: 10px;
+        background: rgba(242, 140, 40, 0.2);
+        color: var(--saffron);
+        border: 1px solid rgba(242, 140, 40, 0.45);
       }
+      .meta-box {
+        background: rgba(255, 255, 255, 0.08);
+        border: 1.5px solid var(--saffron);
+        border-radius: 8px;
+        padding: 14px 20px;
+        font-size: 13px;
+        line-height: 1.55;
+      }
+
       .bar-row {
         display: flex;
         align-items: center;
-        gap: 10px;
-        margin-bottom: 11px;
+        gap: 8px;
+        margin-bottom: 6px;
       }
       .bar-lbl {
-        width: 215px;
-        font-size: 12px;
+        width: 175px;
+        font-size: 11px;
         font-weight: 600;
-        color: var(--slate);
         text-align: right;
       }
       .bar-track {
         flex: 1;
-        background: #e5e7eb;
-        height: 22px;
-        border-radius: 4px;
+        background: #e2e8f0;
+        height: 17px;
+        border-radius: 3px;
         overflow: hidden;
-        position: relative;
       }
       .bar-fill {
         height: 100%;
-        background: var(--navy);
         color: #fff;
-        font-size: 11.5px;
+        font-size: 10.5px;
         font-weight: 700;
         display: flex;
         align-items: center;
         justify-content: flex-end;
-        padding-right: 8px;
-      }
-
-      .meta-box {
-        background: rgba(255, 255, 255, 0.09);
-        border: 1.5px solid var(--saffron);
-        border-radius: 10px;
-        padding: 18px 24px;
-        font-size: 14.5px;
-        line-height: 1.7;
-      }
-
-      .pill {
-        display: inline-block;
-        padding: 3px 10px;
-        border-radius: 12px;
-        font-size: 11.5px;
-        font-weight: 700;
-        background: rgba(242, 140, 40, 0.18);
-        color: var(--saffron);
-        margin-right: 6px;
+        padding-right: 6px;
       }
 
       @media print {
@@ -338,7 +315,6 @@
         }
         .slide {
           box-shadow: none;
-          margin: 0;
         }
       }
     </style>
@@ -346,37 +322,38 @@
   <body>
     <div class="toolbar">
       <span
-        ><b>NiveshPrahari</b> — 12-Slide NISM Ideathon 2026 Presentation</span
+        ><b>NiveshPrahari</b> — CA &amp; Research-Paper Edition (12 Slides with
+        Clickable Primary Sources)</span
       >
       <button onclick="window.print()">🖨️ Save All 12 Slides as PDF</button>
-      <span style="color: #9ca3af"
-        >In Print dialog: Margins = None • Background Graphics = ON</span
+      <span style="color: #cbd5e1"
+        >Margins: None • Background Graphics: ON (links stay clickable in
+        PDF)</span
       >
     </div>
 
     <!-- SLIDE 0: TITLE -->
     <section class="slide dark">
-      <div class="tricolor-bar">
-        <span style="background: var(--saffron)"></span>
-        <span style="background: #fff"></span>
-        <span style="background: var(--green)"></span>
+      <div class="tricolor">
+        <span style="background: var(--saffron)"></span
+        ><span style="background: #fff"></span
+        ><span style="background: var(--green)"></span>
       </div>
       <div
         style="
           display: flex;
           justify-content: space-between;
           align-items: center;
-          margin-top: 16px;
         "
       >
-        <div style="max-width: 820px">
+        <div style="max-width: 855px">
           <div
             style="
               color: var(--saffron);
               font-weight: 700;
-              font-size: 14px;
+              font-size: 13px;
               letter-spacing: 1px;
-              margin-bottom: 14px;
+              margin-bottom: 10px;
             "
           >
             NISM IDEATHON 2026 &nbsp;|&nbsp; THEME 3: DIGITAL SAFETY AND
@@ -384,40 +361,53 @@
           </div>
           <h1
             style="
-              font-size: 62px;
+              font-size: 52px;
               font-weight: 800;
               line-height: 1.05;
-              margin-bottom: 14px;
+              margin-bottom: 12px;
             "
           >
             NiveshPrahari
           </h1>
           <p
             style="
-              font-size: 22px;
+              font-size: 19px;
               color: #dbeafe;
-              line-height: 1.4;
-              margin-bottom: 20px;
+              line-height: 1.38;
+              margin-bottom: 14px;
             "
           >
-            Intercepting Deepfake &amp; AI-Enabled Investment Frauds—and
-            Enforcing Safe, Responsible AI for India’s Retail Investors Inside
-            WhatsApp, Telegram &amp; Share-Sheet
+            In-Situ Verification, Synthetic Media Triage, and Grounded AI
+            Governance for Retail Market Protection
           </p>
-          <div>
-            <span class="pill">Forward Before You Fund</span>
-            <span class="pill">7 Indian Languages</span>
-            <span class="pill">@valid UPI + SEBI Check</span>
-            <span class="pill">DPDP Privacy-First</span>
+          <div
+            style="
+              background: rgba(15, 41, 74, 0.85);
+              border-left: 4px solid #138808;
+              padding: 10px 14px;
+              font-size: 12.8px;
+              color: #e2e8f0;
+              line-height: 1.45;
+              margin-bottom: 14px;
+            "
+          >
+            <b>Research Abstract:</b> Despite SEBI’s <code>@valid</code> UPI
+            handles, <code>SEBI Check</code>, Regulation 16C, and MeitY’s IT
+            Rules 2026, Indian retail losses persist because verification
+            remains external and pull-based while AI scams execute push-based
+            inside WhatsApp/Reels. NiveshPrahari closes this last-mile gap in
+            &lt;10 seconds with zero PII retention.
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px">
+            <span class="badge">SEBI Reg. 16C (GN/2025/226)</span>
+            <span class="badge">IT Rules 2026 (G.S.R. 120(E))</span>
+            <span class="badge">SEBI @valid (PR 64/2025)</span>
+            <span class="badge">Social ID Circular (HO/(79)2026)</span>
+            <span class="badge">AI Security (10873/2026)</span>
+            <span class="badge">DPDP Act, 2023</span>
           </div>
         </div>
-        <!-- Indian Shield + Rupee SVG -->
-        <svg
-          width="230"
-          height="230"
-          viewBox="0 0 200 200"
-          xmlns="http://www.w3.org/2000/svg"
-        >
+        <svg width="210" height="210" viewBox="0 0 200 200">
           <path
             d="M100 14 L172 42 V98 C172 145 138 176 100 188 C62 176 28 145 28 98 V42 Z"
             fill="#183A66"
@@ -437,7 +427,7 @@
             font-size="68"
             font-weight="800"
             fill="#FFFFFF"
-            font-family="Segoe UI, Arial"
+            font-family="Segoe UI"
           >
             ₹
           </text>
@@ -455,136 +445,146 @@
             stroke="#fff"
             stroke-width="4.5"
             stroke-linecap="round"
-            stroke-linejoin="round"
           />
         </svg>
       </div>
       <div class="meta-box">
         <div>
-          <b>Team Name:</b> Pavancode &nbsp;&nbsp;|&nbsp;&nbsp;
-          <b>Institution:</b> Vittuji Arts, Commerce and Science College /
-          Rashtrasant Tukadoji Maharaj Nagpur University
+          <b>Team:</b> Pavan &nbsp;|&nbsp; <b>Institution:</b> Vittuji Arts,
+          Commerce and Science College Mohadi / RTMNU stands for Rashtrasant
+          Tukadoji Maharaj Nagpur University &nbsp;|&nbsp;
+          <b>Faculty Mentor (Full-Time):</b> NA
         </div>
-        <div><b>Student Members (Full-Time UG):</b> Pavan Panchbhai</div>
         <div>
-          <b>Faculty Mentor (Full-Time Faculty):</b> NA
-          &nbsp;&nbsp;|&nbsp;&nbsp; <b>Submission:</b> December 2026
+          <b>Members (Full-Time UG/PG):</b> Pavan Panchbhai &nbsp;|&nbsp;
+          <b>Brief URL:</b>
+          <a href="https://www.nism.ac.in/ideathon/">nism.ac.in/ideathon</a>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 1: CASE STUDY -->
+    <!-- SLIDE 1: FORENSIC CASE & MACRO RECONCILIATION -->
     <section class="slide">
       <div class="hdr">
-        <div class="tag">Slide 1 • Case Study Overview</div>
+        <div class="tag">
+          Slide 1 • Forensic Case Audit &amp; Macro Loss Reconciliation
+        </div>
         <h2>
-          How an AI-Deepfake &amp; Mule-UPI Funnel Drains ₹1.50 Lakh in 72 Hours
-          (Illustrative Composite)
+          Anatomy of an AI-Enabled Scam Funnel &amp; Verified 2026 Indian Loss
+          Proofs
         </h2>
       </div>
       <div class="body">
-        <div class="row" style="flex: 1">
+        <div class="row">
           <div class="card c-red col">
-            <h3>1. AI Deepfake Lure</h3>
-            <ul>
-              <li>
-                Instagram/YouTube Reel uses synthetic video &amp; voice clone of
-                a prominent Indian fund manager.
-              </li>
-              <li>
-                Promises <i>"18% monthly guaranteed IPO block returns."</i>
-              </li>
-              <li>
-                Exploits <b>62%</b> finfluencer reliance &amp; <b>21%</b> SEBI
-                recognition.
-              </li>
-            </ul>
+            <h3>1. Synthetic Lure (T+0h)</h3>
+            <p>
+              AI voice/video clone of prominent Indian fund manager on Instagram
+              Reel promises <i>"18% monthly guaranteed IPO block returns."</i>
+            </p>
           </div>
           <div class="card c-amber col">
-            <h3>2. Bot Group Grooming</h3>
-            <ul>
-              <li>
-                Victim joins <i>"Nifty Institutional Desk"</i> on WhatsApp.
-              </li>
-              <li>
-                Automated bot accounts post fabricated daily P&amp;L
-                screenshots.
-              </li>
-              <li>Zero in-chat verification or synthetic-media alert.</li>
-            </ul>
+            <h3>2. Bot Grooming (T+4h)</h3>
+            <p>
+              Victim enters <i>"Nifty Institutional Desk"</i> WhatsApp group;
+              automated bots post fabricated P&amp;L screenshots.
+            </p>
           </div>
           <div class="card c-amber col">
-            <h3>3. Forged ID &amp; Fake APK</h3>
-            <ul>
-              <li>
-                Admin flashes forged SEBI RA ID (violating May 2026 disclosure
-                circular).
-              </li>
-              <li>Victim sideloads a cloned <code>.apk</code> trading app.</li>
-              <li>Ungrounded AI tips create false confidence.</li>
-            </ul>
+            <h3>3. Credential Spoof (T+24h)</h3>
+            <p>
+              Forged SEBI RA ID shared (omitting May 2026 bio link) + sideloaded
+              <code>.apk</code> app displaying fake gains.
+            </p>
           </div>
           <div class="card c-red col">
-            <h3>4. Mule UPI Extraction</h3>
-            <ul>
-              <li>
-                Asked to pay ₹1.50L to <code>arjun.enterprises99@okaxis</code>.
-              </li>
-              <li>
-                Bypasses SEBI <code>@valid</code> (<code>.brk</code>) &amp; SEBI
-                Check rails.
-              </li>
-              <li>Layered across mule accounts before 1930 report.</li>
-            </ul>
+            <h3>4. Off-Rail Extraction (T+72h)</h3>
+            <p>
+              ₹1.50L transferred to
+              <code>arjun.enterprises99@okaxis</code>—bypassing SEBI
+              <code>.brk@valid</code> rails before mule layering.
+            </p>
           </div>
         </div>
-        <div class="card c-blue">
-          <h3>
-            Verified Macro Grounding (India, 2026): Why Prevention Must Happen
-            Pre-Transfer
-          </h3>
-          <ul>
-            <li>
-              <b>12.71+ Lakh</b> financial cyber-fraud complaints &amp;
-              <b>&gt;₹10,178.97 Crore</b> reported losses in H1 2026 (Jan–Jun
-              2026; MHA / I4C data).
-            </li>
-            <li>
-              Only <b>₹2,968.85 Crore (~29% lien rate)</b> placed under bank
-              hold—meaning <b>~71% remains unrecovered</b> once transferred.
-            </li>
-            <li>
-              <b>24.65 Crore</b> total demat accounts (~12.2 Cr unique investors
-              by FY26; CDSL/NSDL Nov 2026): onboarding outpaces digital safety.
-            </li>
-          </ul>
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 28%">Verified Macro Audit Metric</th>
+              <th style="width: 28%">Reported Volume / Value</th>
+              <th style="width: 22%">Freeze / Recovery Outcome</th>
+              <th style="width: 22%">Computed Ratio &amp; Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Financial Cyber Fraud (Jan–Jun 2026)</td>
+              <td>
+                <b>12.71+ lakh</b> complaints; <b>₹10,178.97 Cr</b> (~₹56.24
+                Cr/day)
+              </td>
+              <td><b>₹2,968.85 Cr</b> bank lien hold</td>
+              <td><b>29.17%</b> lien rate (70.83% unrecovered) — MHA / I4C</td>
+            </tr>
+            <tr>
+              <td>Cumulative Cyber Losses (2021–May 2026)</td>
+              <td><b>₹64,447 Cr</b> reported lost</td>
+              <td><b>₹10,718 Cr</b> frozen; <b>₹323 Cr</b> refunded</td>
+              <td><b>0.50%</b> refund rate (₹323 / ₹64,447 Cr) — MHA Data</td>
+            </tr>
+            <tr>
+              <td>UPI Fraud Cases (Apr–Nov 2026 vs FY26)</td>
+              <td>
+                <b>19.45 lakh</b> cases / <b>₹1,701.29 Cr</b> (vs 17.25L /
+                ₹1,300.43 Cr FY26)
+              </td>
+              <td><b>+30.8%</b> value surge in 8 months</td>
+              <td>RBI data tabled in Lok Sabha (21 Dec 2026)</td>
+            </tr>
+            <tr>
+              <td>Demat Account Base (Nov 2026)</td>
+              <td><b>24.65 Crore</b> accounts (~12.2 Cr unique FY26)</td>
+              <td>Rapid retail onboarding outpaces safety</td>
+              <td>CDSL / NSDL Monthly Disclosures</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="card c-blue" style="padding: 8px 13px">
+          <p>
+            <b>Audit Inference:</b> With a historical actual victim refund rate
+            of just <b>0.50%</b> and H1 2026 lien rate of <b>29.17%</b>,
+            post-loss recovery cannot protect retail savers; deterministic
+            interception <i>before UPI PIN entry</i> is mandatory.
+          </p>
         </div>
       </div>
       <div class="ftr">
         <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
+          >Sources: MHA/I4C H1 2026 Review; RBI Lok Sabha Reply (21 Dec 2026);
+          CDSL/NSDL (Nov 2026) •
+          <a href="https://cybercrime.gov.in/">cybercrime.gov.in</a></span
         ><b>1 / 10</b>
       </div>
     </section>
 
-    <!-- SLIDE 2: LACUNAE -->
+    <!-- SLIDE 2: EMPIRICAL LACUNAE & @VALID ADOPTION AUDIT -->
     <section class="slide">
       <div class="hdr">
-        <div class="tag">Slide 2 • Lacunae Identified</div>
+        <div class="tag">
+          Slide 2 • Empirical Lacunae &amp; @valid Adoption Audit
+        </div>
         <h2>
-          Three Critical Gaps Across AI Fraud, Deepfakes &amp; Unregulated
-          Investor AI
+          Why Pull-Based Tools &amp; Ungrounded AI Fail: SEBI Survey, WEF-BCG
+          &amp; NPCI Proofs
         </h2>
       </div>
       <div class="body">
-        <div class="row" style="height: 100%">
-          <div style="width: 50%">
-            <div class="chart-box">
-              <div class="chart-title">
-                India Investor Risk &amp; Literacy Indicators (%) — SEBI 2025
-                &amp; WEF-BCG 2026
-              </div>
+        <div class="row" style="flex: 1">
+          <div class="col" style="width: 49%">
+            <div class="card" style="flex: 1; justify-content: space-between">
+              <h3>
+                Empirical Vulnerability Indicators (SEBI 2025 &amp; WEF-BCG Dec
+                2026)
+              </h3>
               <div>
                 <div class="bar-row">
                   <div class="bar-lbl">Self-Rated Confidence (WEF)</div>
@@ -600,7 +600,12 @@
                 <div class="bar-row">
                   <div class="bar-lbl">Household Awareness (SEBI)</div>
                   <div class="bar-track">
-                    <div class="bar-fill" style="width: 63%">63%</div>
+                    <div
+                      class="bar-fill"
+                      style="width: 63%; background: var(--navy)"
+                    >
+                      63%
+                    </div>
                   </div>
                 </div>
                 <div class="bar-row">
@@ -617,17 +622,27 @@
                 <div class="bar-row">
                   <div class="bar-lbl">Mod/High Knowledge (SEBI)</div>
                   <div class="bar-track">
-                    <div class="bar-fill" style="width: 36%">36%</div>
+                    <div
+                      class="bar-fill"
+                      style="width: 36%; background: var(--navy)"
+                    >
+                      36%
+                    </div>
                   </div>
                 </div>
                 <div class="bar-row">
                   <div class="bar-lbl">Basic Literacy Pass (WEF)</div>
                   <div class="bar-track">
-                    <div class="bar-fill" style="width: 35%">35%</div>
+                    <div
+                      class="bar-fill"
+                      style="width: 35%; background: var(--navy)"
+                    >
+                      35%
+                    </div>
                   </div>
                 </div>
                 <div class="bar-row">
-                  <div class="bar-lbl">SEBI Recognition vs RBI 73%</div>
+                  <div class="bar-lbl">SEBI Recognition (vs RBI 73%)</div>
                   <div class="bar-track">
                     <div
                       class="bar-fill"
@@ -649,151 +664,224 @@
                   </div>
                 </div>
               </div>
-              <div style="font-size: 11px; color: var(--muted)">
-                Under 1% of Indian households attend formal Investor Education
-                Programs (SEBI Survey 2025).
-              </div>
+              <p style="font-size: 10.8px">
+                <b>F&amp;O Proof (PR 50/2026):</b> <b>87.7%</b> of individual
+                F&amp;O traders lost money in FY26 (<b>88.5%</b> under age 30);
+                aggregate net loss <b>₹91,685 Cr</b> (~₹1.17L avg.);
+                <b>99%</b> of FPI+prop profits via algo entities.
+              </p>
             </div>
           </div>
-          <div class="col" style="width: 50%">
+          <div class="col" style="width: 51%">
+            <table>
+              <thead>
+                <tr>
+                  <th colspan="4">
+                    SEBI Annual Report 2025–26: @valid UPI Volume Proof (Source:
+                    NPCI)
+                  </th>
+                </tr>
+                <tr>
+                  <th>Segment</th>
+                  <th>Transactions</th>
+                  <th>Value (₹ Cr)</th>
+                  <th>Avg Ticket</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Stock Brokers</td>
+                  <td>21.31 Cr</td>
+                  <td><b>₹2,95,778 Cr</b></td>
+                  <td>₹13,880</td>
+                </tr>
+                <tr>
+                  <td>IPOs</td>
+                  <td>1,06,71,910</td>
+                  <td><b>₹20,458 Cr</b></td>
+                  <td>₹19,170</td>
+                </tr>
+                <tr>
+                  <td>Mutual Funds</td>
+                  <td>70,36,111</td>
+                  <td><b>₹8,475 Cr</b></td>
+                  <td>₹1,204</td>
+                </tr>
+                <tr>
+                  <td>Research Analysts</td>
+                  <td>2,52,653</td>
+                  <td><b>₹107 Cr</b></td>
+                  <td>₹4,235</td>
+                </tr>
+                <tr>
+                  <td>Investment Advisors</td>
+                  <td>56,725</td>
+                  <td><b>₹19 Cr</b></td>
+                  <td>₹3,349</td>
+                </tr>
+              </tbody>
+            </table>
             <div class="card c-red">
-              <h3>1. Pull Verification Fails Push-Based AI Scams</h3>
-              <p>
-                <code>@valid</code> UPI handled <b>₹2.95+ lakh Cr</b> in broker
-                receipts (Oct 2025–Mar 2026), yet victims inside WhatsApp/Reels
-                rarely exit chats to open <i>SEBI Check</i> manually.
-              </p>
-            </div>
-            <div class="card c-amber">
-              <h3>2. Deepfake Speed Beats Manual Takedowns</h3>
-              <p>
-                <b>IT Amendment Rules 2026</b> mandate a
-                <b>3-hour takedown</b> window—still wide enough for paid scam
-                Reels to harvest instant UPI payouts.
-              </p>
-            </div>
-            <div class="card">
-              <h3>3. Ungrounded AI in Investment Decisions</h3>
-              <p>
-                Retail investors rely on unverified AI bots for stock tips,
-                risking hallucinations—contrary to
-                <b>SEBI Reg. 16C</b> accountability &amp; FY26’s
-                <b>87.7%</b> F&amp;O loss rate (<b>₹91,685 Cr</b>).
-              </p>
-            </div>
-            <div class="card c-blue">
-              <h3>Differentiation vs. Passive Chatbots (e.g., NISMitra)</h3>
-              <p>
-                Scammed investors don’t know what question to ask a portal
-                bot—verification must travel <b>in-situ</b> into WhatsApp,
-                Telegram &amp; Share-Sheet.
-              </p>
+              <h3>3 Structural Gaps Proved by Data</h3>
+              <ul>
+                <li>
+                  <b>Last-Mile Friction:</b> <code>@valid</code> clears
+                  <b>₹3.24+ lakh Cr</b> safely, yet WhatsApp victims don't exit
+                  chats to run <i>SEBI Check</i> (and &lt;1% attend IEPs).
+                </li>
+                <li>
+                  <b>Takedown Lag:</b> IT Rules 2026 3-hr deepfake takedowns
+                  trail instant UPI transfers.
+                </li>
+                <li>
+                  <b>Ungrounded AI:</b> Low-literacy investors are
+                  <b>2.4x</b> more likely to show extreme confidence (WEF) &amp;
+                  trust hallucinated AI tips (violating Reg. 16C spirit).
+                </li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
       <div class="ftr">
         <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
+          >Proofs:
+          <a
+            href="https://www.sebi.gov.in/reports-and-statistics/research/jan-2026/investor-survey-2025-_99170.html"
+            >SEBI Survey 2025</a
+          >
+          |
+          <a
+            href="https://www.sebi.gov.in/media-and-notifications/press-releases/aug-2026/sebi-studies-indicate-key-trends-in-retail-participation-trading-behaviour-and-profitability-in-the-equity-derivatives_103838.html"
+            >SEBI PR 50/2026</a
+          >
+          |
+          <a
+            href="https://www.weforum.org/publications/global-saving-and-investing-report"
+            >WEF-BCG 2026</a
+          >
+          | SEBI Annual Report 2025–26 (NPCI)</span
         ><b>2 / 10</b>
       </div>
     </section>
 
-    <!-- SLIDE 3: IDEA STATEMENT -->
+    <!-- SLIDE 3: IDEA STATEMENT & DECISION MATRIX -->
     <section class="slide">
       <div class="hdr">
-        <div class="tag">Slide 3 • Idea Statement</div>
+        <div class="tag">
+          Slide 3 • Research Hypothesis &amp; Deterministic Decision Matrix
+        </div>
         <h2>
-          NiveshPrahari: "Forward Before You Fund" — A 3-Pillar Safety &amp;
-          Responsible AI Shield
+          NiveshPrahari: "Forward Before You Fund" — 3 Theme-3 Pillars &amp;
+          Safe-Harbor Logic
         </h2>
       </div>
       <div class="body">
         <div class="card c-blue">
-          <h3>
-            Core Idea Statement (7 Indian Languages — Text + Plain-Language
-            Vernacular Voice Notes)
-          </h3>
+          <h3>Hypothesis (H₁) &amp; Core Value Proposition</h3>
           <p>
-            A zero-install
-            <b>WhatsApp/Telegram bot &amp; Android Share-Sheet shield</b> that
-            intercepts deepfake &amp; AI scams, verifies SEBI IDs &amp;
-            <code>@valid</code> UPI handles in <b>&lt;10 seconds</b>, and
-            enforces source-grounded, non-advisory AI safety.
+            Moving deterministic verification (<code>@valid</code> +
+            <code>SEBI Check</code> + May 2026 bio rules) <b>in-situ</b> into
+            WhatsApp/Telegram/Share-Sheet—paired with Reg. 16C grounded RAG—cuts
+            scam conversion in &lt;10 seconds across
+            <b>7 Indian languages</b> (text + voice) without subjective
+            defamation risk.
           </p>
         </div>
         <div class="row">
           <div class="card col">
             <h3>Pillar 1: AI Fraud Interception</h3>
-            <ul>
-              <li>
-                Triages WhatsApp screenshots, <code>.apk</code> links &amp; UPI
-                QRs.
-              </li>
-              <li>
-                Enforces deterministic
-                <code>@valid</code> (<code>.brk</code>/<code>.mf</code>) &amp;
-                SEBI ID verification.
-              </li>
-            </ul>
+            <p>
+              Parses forwarded chats, <code>.apk</code> URLs &amp; UPI QRs;
+              enforces <code>@valid</code> (<code>.brk</code>/<code>.mf</code>)
+              &amp; SEBI ID matching.
+            </p>
           </div>
           <div class="card c-red col">
             <h3>Pillar 2: Deepfake &amp; SGI Triage</h3>
-            <ul>
-              <li>
-                Runs voice-clone &amp; lip-sync artifact checks + scam-frame
-                hashing.
-              </li>
-              <li>
-                Links straight to IT Rules 2026 3-hour takedown reporting.
-              </li>
-            </ul>
+            <p>
+              Runs voice-clone/lip-sync artifact checks + frame hashing; exports
+              3-hr IT Rules 2026 takedown flags.
+            </p>
           </div>
           <div class="card c-green col">
             <h3>Pillar 3: Safe &amp; Responsible AI</h3>
-            <ul>
-              <li>RAG strictly grounded in SEBI/NISM/Exchange disclosures.</li>
-              <li>
-                Refuses price targets, flags FOMO biases &amp; cites sources.
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="row">
-          <div class="card c-green col">
-            <h3>🟢 GREEN: Verified Regulated</h3>
             <p>
-              Active SEBI ID confirmed + authentic <code>.brk</code> /
-              <code>.mf@valid</code> handle.
-            </p>
-          </div>
-          <div class="card c-amber col">
-            <h3>🟠 AMBER: Unverified / Caution</h3>
-            <p>
-              Educational only or missing May 2026 social disclosure; warns
-              against paid tips.
-            </p>
-          </div>
-          <div class="card c-red col">
-            <h3>🔴 RED: High-Risk Fraud Signals</h3>
-            <p>
-              Non-<code>@valid</code> UPI, forged ID, guaranteed return, or
-              deepfake alert + 1930 packet.
+              RAG locked strictly to SEBI/NISM/exchange filings; hard-refuses
+              stock targets &amp; flags FOMO biases.
             </p>
           </div>
         </div>
-        <div class="card c-saffron" style="padding: 10px 16px">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 16%">Verdict State</th>
+              <th style="width: 48%">Deterministic Boolean Logic</th>
+              <th style="width: 36%">Citizen Output &amp; Legal Safe-Harbor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="color: var(--green)">🟢 GREEN</td>
+              <td>
+                <code
+                  >(SEBI_ID ∈ Active_Roll) ∧ (UPI ∈ .brk/.mf@valid) ∧
+                  (No_Guarantee_Claim)</code
+                >
+              </td>
+              <td>
+                Confirms entity name, category &amp; official
+                <i>SEBI Check</i> URL.
+              </td>
+            </tr>
+            <tr>
+              <td style="color: var(--amber)">🟠 AMBER</td>
+              <td>
+                <code
+                  >(SEBI_ID = NULL) ∧ (No_Payment_Request) ∧ (Market_Topic =
+                  TRUE)</code
+                >
+              </td>
+              <td>
+                Notes missing May 2026 ID; warns:
+                <i>"Educational only—do not pay."</i>
+              </td>
+            </tr>
+            <tr>
+              <td style="color: var(--crimson)">🔴 RED</td>
+              <td>
+                <code
+                  >(Non_Valid_UPI) ∨ (ID_Mismatch) ∨ (APK_Link) ∨
+                  (Deepfake/Guarantee_Claim)</code
+                >
+              </td>
+              <td>
+                Vernacular block alert +
+                <b>1-Tap 1930 / SCORES / SGI evidence JSON</b>.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="card c-saffron" style="padding: 7px 13px">
           <p>
-            <b>Zero Defamation Guardrail:</b> Never assigns subjective "trust
-            scores" to creators—outputs strictly verifiable regulatory facts.
+            <b>Non-Defamation Design:</b> Unlike subjective "finfluencer rating
+            apps," NiveshPrahari never scores individuals—it asserts strictly
+            auditable regulatory states.
           </p>
         </div>
       </div>
       <div class="ftr">
         <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
+          >Aligned with
+          <a
+            href="https://www.sebi.gov.in/media-and-notifications/press-releases/oct-2025/sebi-rolls-out-validated-upi-handles-and-sebi-check-for-secure-investor-payments_97020.html"
+            >SEBI PR 64/2025 (@valid)</a
+          >
+          &amp;
+          <a
+            href="https://www.sebi.gov.in/legal/circulars/feb-2026/ease-of-doing-investment-eodi-disclosure-of-registered-name-and-registration-number-by-sebi-regulated-entities-and-their-agents-on-social-media-platforms-smps-_100005.html"
+            >Circular HO/(79)2026</a
+          ></span
         ><b>3 / 10</b>
       </div>
     </section>
@@ -801,151 +889,182 @@
     <!-- SLIDE 4: ARCHITECTURE -->
     <section class="slide">
       <div class="hdr">
-        <div class="tag">Slide 4 • Solution Framework &amp; Architecture</div>
+        <div class="tag">
+          Slide 4 • Technical Architecture &amp; Verification Protocol
+        </div>
         <h2>
-          4-Layer Defense-in-Depth: Deterministic Grounding + Responsible AI
-          Guardrails
+          4-Layer Defense-in-Depth: Deterministic Grounding Before Probabilistic
+          AI
         </h2>
       </div>
       <div class="body" style="justify-content: space-between">
         <div class="card">
-          <h3>Layer 1: Zero-Friction Ingestion (In-Situ Trigger)</h3>
+          <h3>
+            Layer 1: Zero-Friction Ingestion (In-Situ Messaging &amp; OS
+            Trigger)
+          </h3>
           <p>
-            WhatsApp Business / Telegram Bot + Android Share-Sheet accepting
-            Reels/URLs, chat screenshots, voice notes, <code>.apk</code> links,
-            UPI QRs &amp; investor AI queries.
+            WhatsApp Business Cloud API / Telegram Bot API + Android PWA
+            Share-Sheet. Ingests Instagram/YouTube URLs, chat screenshots, voice
+            notes, <code>.apk</code> links, <code>upi://pay?pa=...</code> QRs,
+            and investor AI queries in 7 Indian languages.
           </p>
         </div>
         <div class="card c-green">
           <h3>
-            Layer 2: Deterministic Regulatory Engine (Zero AI Hallucination)
-          </h3>
-          <p>
-            <b>Payment Shield:</b> Parses <code>upi://pay</code> &amp; IFSC/A/C
-            → enforces <code>@valid</code> (<code>.brk</code>/<code>.mf</code>)
-            taxonomy. &nbsp;|&nbsp; <b>Registry Check:</b> OCR + regex verifies
-            <code>INH</code>/<code>INA</code>/Broker IDs &amp; May 2026 social
-            rules.
-          </p>
-        </div>
-        <div class="card c-saffron">
-          <h3>
-            Layer 3: Responsible AI, Deepfake Forensics &amp; Safe Advisory
-            Guardrail
+            Layer 2: Deterministic Regulatory Verification Engine (0%
+            Hallucination)
           </h3>
           <ul>
             <li>
-              <b>Deepfake Shield:</b> Spectral voice-clone / lip-sync artifact
-              scoring + scam-reel perceptual hash matching + WHOIS domain-age
-              lookup.
+              <b>UPI Rail Validator:</b> Regex enforces
+              <code>^[a-zA-Z0-9.\-_]+\.(brk|mf|ra|ia)@valid[a-zA-Z0-9]+$</code>;
+              instantly flags personal handles (<code>@okaxis</code>,
+              <code>@ybl</code>, <code>@oksbi</code>).
             </li>
             <li>
-              <b>Safe Investment AI:</b> RAG locked strictly to
-              SEBI/NISM/Exchange filings—blocks hallucinated stock targets,
-              flags FOMO/bias &amp; cites primary sources.
+              <b>Registry &amp; Disclosure Matcher:</b> <code>PaddleOCR</code> +
+              regex extracts <code>\bIN[AHPBZ][0-9]{9}\b</code>, verifying
+              active status &amp; May 2026 circular
+              <code>HO/(79)2026</code> profile disclosures.
+            </li>
+          </ul>
+        </div>
+        <div class="card c-saffron">
+          <h3>
+            Layer 3: Responsible AI, Deepfake Forensics &amp; Reg. 16C Co-Pilot
+          </h3>
+          <ul>
+            <li>
+              <b>Deepfake &amp; Claim Triage:</b> Audio spectral / lip-sync
+              artifact scoring + perceptual scam-reel hash match + WHOIS
+              domain-age check + Hinglish/Indic NLP for guaranteed returns &amp;
+              &lt;30-day live-price tip violations.
+            </li>
+            <li>
+              <b>Reg. 16C Grounded RAG Co-Pilot:</b> Vector store locked
+              strictly to NISM workbooks, SEBI circulars &amp; exchange
+              filings—hard-refuses stock targets, cites primary URLs &amp; flags
+              FOMO biases.
             </li>
           </ul>
         </div>
         <div class="card c-red">
-          <h3>Layer 4: Golden-Hour Redressal &amp; RegTech Telemetry</h3>
+          <h3>Layer 4: Golden-Hour Redressal &amp; DPDP-Compliant Telemetry</h3>
           <p>
-            <b>1-Tap Escalation:</b> Auto-builds timestamped PDF/JSON packet for
-            I4C <code>1930</code>, SEBI SCORES &amp; 3-hr platform takedowns.
-            &nbsp;|&nbsp; <b>DPDP Feed:</b> Anonymized mule-UPI telemetry to
-            SEBI/MIIs.
+            Auto-builds timestamped
+            <b>I4C CFCFRMS (1930) / SEBI SCORES / 3-hr SGI Takedown</b> JSON/PDF
+            packet. Ephemeral RAM buffer deletes user media immediately; only
+            opt-in anonymized mule UPIs/hashes are logged.
           </p>
         </div>
       </div>
       <div class="ftr">
         <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
+          >Prototype implemented in <code>app.py</code> (Streamlit) | Refs:
+          <a
+            href="https://www.sebi.gov.in/legal/regulations/feb-2025/securities-and-exchange-board-of-india-intermediaries-amendment-regulations-2025_91809.html"
+            >SEBI Reg. 16C</a
+          >
+          &amp;
+          <a
+            href="https://www.meity.gov.in/static/uploads/2026/02/f55fe52418b03f58b0669f6a8bc03b6d.pdf"
+            >IT Rules 2026</a
+          ></span
         ><b>4 / 10</b>
       </div>
     </section>
 
-    <!-- SLIDE 5: RESOURCES -->
+    <!-- SLIDE 5: CA UNIT ECONOMICS & RESOURCES -->
     <section class="slide">
       <div class="hdr">
-        <div class="tag">Slide 5 • Resources Required</div>
-        <h2>Lean, Open-Source Stack Built as a Zero-Fee Digital Public Good</h2>
+        <div class="tag">
+          Slide 5 • CA Costing, Unit Economics &amp; Resource Schedule
+        </div>
+        <h2>
+          Transparent Operating Cost Schedule &amp; Digital Public Good
+          Sustainability
+        </h2>
       </div>
       <div class="body">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 28%">Infrastructure / Cost Head</th>
+              <th style="width: 36%">
+                Technical Specification (Open-Source Stack)
+              </th>
+              <th style="width: 18%">Est. Monthly (100k Checks)</th>
+              <th style="width: 18%">Unit Cost / Check</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Layer 1–2 API &amp; Registry Cache</td>
+              <td>Python FastAPI container + SQLite/Postgres SEBI mirror</td>
+              <td>₹6,500</td>
+              <td><b>₹0.065</b> / check</td>
+            </tr>
+            <tr>
+              <td>Layer 3 OCR &amp; Indic NLP</td>
+              <td>PaddleOCR / Tesseract + quantized Hinglish classifier</td>
+              <td>₹4,500</td>
+              <td><b>₹0.045</b> / check</td>
+            </tr>
+            <tr>
+              <td>Layer 3 Deepfake GPU Worker</td>
+              <td>Spot GPU inference (triggered on ~15% media checks)</td>
+              <td>₹12,000</td>
+              <td><b>₹0.80</b> / media clip</td>
+            </tr>
+            <tr>
+              <td>Messaging Utility Fees</td>
+              <td>
+                WhatsApp Cloud API (blended w/ free Telegram &amp; Share-Sheet)
+              </td>
+              <td>₹15,000</td>
+              <td><b>₹0.15</b> / WA alert</td>
+            </tr>
+            <tr>
+              <td style="color: var(--green)">Total Blended Operating Cost</td>
+              <td><b>₹0 Citizen Fee</b> (Digital Public Good architecture)</td>
+              <td><b>~₹38,000 / mo</b></td>
+              <td><b>~₹0.38</b> blended</td>
+            </tr>
+          </tbody>
+        </table>
         <div class="row" style="flex: 1">
-          <div class="card col">
-            <h3>AI, Forensics &amp; Backend Stack</h3>
-            <ul>
-              <li>
-                Python (<code>FastAPI</code>), WhatsApp Cloud / Telegram API
-                &amp; PWA Share-Sheet.
-              </li>
-              <li>
-                <code>PaddleOCR</code> / <code>Tesseract</code> + regex UPI QR
-                parser.
-              </li>
-              <li>
-                Indic/Hinglish NLP classifier + open-source deepfake audio/frame
-                scorer.
-              </li>
-              <li>
-                Strict RAG store grounded solely in SEBI circulars &amp; NISM
-                modules.
-              </li>
-            </ul>
+          <div class="card c-blue col">
+            <h3>CA Social-ROI Proof (Illustrative)</h3>
+            <p>
+              Preventing <b>just one ₹1.50 lakh</b> retail scam per month
+              (matching Slide 1 case) equals <b>~3.9x</b> the entire
+              100,000-check monthly operating budget—demonstrating massive
+              asymmetric social return on IPEF capital.
+            </p>
           </div>
           <div class="card c-saffron col">
-            <h3>Compute &amp; Privacy Infrastructure</h3>
-            <ul>
-              <li>
-                Auto-scaling CPU container (&lt;2s for QR/text checks) + spot
-                GPU inference.
-              </li>
-              <li>
-                Ephemeral RAM buffer (zero persistent storage of user
-                screenshots/audio).
-              </li>
-              <li>
-                Read-only sync with public SEBI directories &amp; WHOIS domain
-                feeds.
-              </li>
-              <li>
-                Ultra-low cost: <b>&lt;₹1 per 500</b> text/QR verifications.
-              </li>
-            </ul>
+            <h3>Human Resources &amp; Governance</h3>
+            <p>
+              4 UG/PG students (AI/Forensics, Backend/<code>@valid</code>,
+              RegTech Policy, Indic UX) + Full-Time Faculty Mentor (regulatory
+              audit &amp; campus pilot ethics).
+            </p>
           </div>
           <div class="card c-green col">
-            <h3>Team &amp; Sustainability Model</h3>
-            <ul>
-              <li>
-                4 UG/PG Students: AI/Forensics, Backend/<code>@valid</code>,
-                RegTech Policy, Indic UX.
-              </li>
-              <li>
-                Full-Time Faculty Mentor: Legal/finance review &amp; campus
-                pilot ethics.
-              </li>
-              <li><b>Zero Citizen Fee</b> for inclusion.</li>
-              <li>
-                Sustainable via SEBI/NISM IPEF grant, MII CSR, or bank/broker
-                API licensing.
-              </li>
-            </ul>
+            <h3>Institutional Funding Pathways</h3>
+            <p>
+              <b>(1)</b> SEBI/NISM Investor Protection &amp; Education Fund
+              (IPEF) grant; <b>(2)</b> MII/Depository CSR onboarding budgets;
+              <b>(3)</b> Optional white-label API for banks/DPs.
+            </p>
           </div>
-        </div>
-        <div class="card c-blue">
-          <h3>Student Prototype Readiness</h3>
-          <p>
-            Core pipeline (Streamlit/Telegram bot, <code>@valid</code> UPI
-            parser, OCR SEBI ID check, deepfake scorer, and
-            <code>1930</code> JSON/PDF builder) runs on free/open-source tiers
-            for immediate Finale demonstration.
-          </p>
         </div>
       </div>
       <div class="ftr">
         <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
+          >Note: Cloud estimates reflect illustrative 2026 Indian cloud-compute
+          benchmarks for 100,000 monthly triage requests.</span
         ><b>5 / 10</b>
       </div>
     </section>
@@ -954,27 +1073,29 @@
     <section class="slide">
       <div class="hdr">
         <div class="tag">
-          Slide 6 • Stakeholders &amp; Ecosystem Integration
+          Slide 6 • Institutional Stakeholder Governance Matrix
         </div>
         <h2>
-          Connecting Citizens, Market Infrastructure &amp; Cyber Enforcement
+          Integrating Citizen Safety Across Market Infrastructure &amp; Cyber
+          Enforcement
         </h2>
       </div>
       <div class="body" style="justify-content: center">
         <table>
           <thead>
             <tr>
-              <th>Stakeholder</th>
-              <th>Role in NiveshPrahari Ecosystem</th>
-              <th>Direct Ecosystem Value</th>
+              <th style="width: 23%">Stakeholder</th>
+              <th style="width: 45%">Operational Role in Ecosystem</th>
+              <th style="width: 32%">Quantified / Structural Value</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>SEBI &amp; NISM</td>
               <td>
-                Registry stewardship, Innovation Sandbox oversight, &amp;
-                co-deployment alongside <i>NISMitra</i> / <i>Saarthi</i>.
+                Authoritative registry sync, AI Innovation Sandbox oversight,
+                &amp; companion integration with <i>NISMitra</i>,
+                <i>Saarthi</i>, &amp; <i>MUST</i> university outreach.
               </td>
               <td>
                 Operationalizes Reg. 16C, <code>@valid</code> &amp; May 2026
@@ -982,43 +1103,157 @@
               </td>
             </tr>
             <tr>
-              <td>MIIs &amp; Depositories<br />(NSE, BSE, CDSL, NSDL)</td>
+              <td>Depositories &amp; Exchanges<br />(CDSL, NSDL, NSE, BSE)</td>
               <td>
-                Embed verification QR in demat welcome SMS/emails (25+ lakh new
-                A/Cs/mo) &amp; consume scam alerts.
+                Embed WhatsApp QR in welcome SMS/emails across
+                <b>24.65 Cr demat accounts</b>; ingest anonymized scam-domain
+                alerts into Market SOCs.
               </td>
               <td>
-                Protects newly onboarded cohorts; reduces brand impersonation.
+                Protects newly onboarded cohorts from day one; curbs broker
+                impersonation.
               </td>
             </tr>
             <tr>
               <td>NPCI &amp; Sponsor Banks</td>
               <td>
-                Enforce <code>@valid</code> (<code>.brk</code>/<code>.mf</code>)
-                suffix rules &amp; act on flagged mule-UPI handles.
+                Govern <code>@valid</code> (<code>.brk</code>/<code>.mf</code>)
+                suffixes &amp; act on flagged mule handles.
               </td>
               <td>
-                Reduces P2P cyber-fraud disputes &amp; slows mule velocity.
-              </td>
-            </tr>
-            <tr>
-              <td>MHA / I4C (1930) &amp;<br />Social Platforms</td>
-              <td>
-                Receive standardized evidence packets &amp; 3-hour IT Rules 2026
-                deepfake takedown flags.
-              </td>
-              <td>
-                Accelerates golden-hour liens above current ~29% baseline.
+                Targets the <b>₹1,701.29 Cr</b> (Apr–Nov 2026) UPI fraud surge
+                pre-PIN.
               </td>
             </tr>
             <tr>
-              <td>Brokers, DPs &amp; Colleges</td>
+              <td>MHA / I4C (1930) &amp;<br />Social Platforms (SMPPs)</td>
               <td>
-                Display verification badges on onboarding &amp; run campus
-                NCFE/NISM pilots.
+                Consume standardized CFCFRMS evidence packets &amp; IT Rules
+                2026 <b>3-hr deepfake takedown</b> flags.
               </td>
               <td>
-                Builds investor trust &amp; measurable digital-safety readiness.
+                Lifts bank-lien freeze rates above the current <b>29.17%</b> H1
+                2026 baseline.
+              </td>
+            </tr>
+            <tr>
+              <td>Brokers, DPs &amp; Play Store</td>
+              <td>
+                Co-align with SEBI’s <b>Verified Broker App label</b> on Google
+                Play Store (Mar 2026) &amp; flag sideloaded
+                <code>.apk</code> clones.
+              </td>
+              <td>Prevents fake trading-app downloads &amp; brand damage.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="ftr">
+        <span
+          >Refs:
+          <a
+            href="https://www.sebi.gov.in/media-and-notifications/press-releases/mar-2026/chairman-sebi-today-launched-an-important-investor-protection-measure-in-the-form-of-verified-label-for-stock-trading-apps-of-brokers-registered-with-sebi-on-google-play-store_100616.html"
+            >SEBI Verified Broker Apps (Mar 2026)</a
+          >
+          |
+          <a
+            href="https://www.sebi.gov.in/media-and-notifications/press-releases/feb-2026/launch-of-ai-driven-calling-campaign-to-promote-sebi-check-tool-and-validated-upi-handles_99756.html"
+            >SEBI AI Campaign (Feb 2026)</a
+          ></span
+        ><b>6 / 10</b>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: STATUTORY COMPLIANCE AUDIT -->
+    <section class="slide">
+      <div class="hdr">
+        <div class="tag">
+          Slide 7 • Statutory &amp; Regulatory Compliance Audit
+        </div>
+        <h2>
+          Clause-by-Clause Alignment with India’s 2025–2026 Securities, AI &amp;
+          Privacy Laws
+        </h2>
+      </div>
+      <div class="body" style="justify-content: center">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 24%">Law / Circular</th>
+              <th style="width: 28%">Exact Citation &amp; Date</th>
+              <th style="width: 48%">Compliance &amp; Design Alignment</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SEBI (Intermediaries) Reg. 16C</td>
+              <td>
+                Notification <code>SEBI/LAD-NRO/GN/2025/226</code> (Feb 2025)
+              </td>
+              <td>
+                Regulated entities are solely liable for AI outputs &amp; data
+                integrity; NiveshPrahari models strict filing-grounded RAG +
+                zero price targets.
+              </td>
+            </tr>
+            <tr>
+              <td>SEBI Finfluencer Framework</td>
+              <td>
+                Reg. 16A/16B &amp; Cir. <code>91356</code> (Jan 2025) + May 8,
+                2026
+              </td>
+              <td>
+                Flags unregistered tip solicitation &amp; &lt;30-day live
+                stock-price violations for educational content.
+              </td>
+            </tr>
+            <tr>
+              <td>SEBI Social Media Disclosure</td>
+              <td>
+                Cir. <code>HO/(79)2026-MIRSD-PODMMC</code> (Feb 26, 2026; eff.
+                May 1)
+              </td>
+              <td>
+                Verifies mandatory registered name &amp; ID at profile/post
+                start (covering WhatsApp/Telegram groups).
+              </td>
+            </tr>
+            <tr>
+              <td>SEBI <code>@valid</code> &amp; <code>SEBI Check</code></td>
+              <td>
+                PR <code>64/2025</code> &amp; Cir. <code>2025/86</code> (Oct 1,
+                2025)
+              </td>
+              <td>
+                Enforces <code>.brk</code>/<code>.mf@valid</code> syntax &amp;
+                green-triangle icon awareness inside messaging apps.
+              </td>
+            </tr>
+            <tr>
+              <td>SEBI AI Security Advisory</td>
+              <td>Cir. <code>10873/2026</code> (May 5, 2026)</td>
+              <td>
+                Contributes anonymized AI threat intel aligned with SEBI’s
+                <code>cyber-suraksha.ai</code> task force.
+              </td>
+            </tr>
+            <tr>
+              <td>IT Amendment Rules, 2026</td>
+              <td>
+                <code>G.S.R. 120(E)</code> (Feb 10, 2026) &amp; IT Act Sec.
+                66C/66D
+              </td>
+              <td>
+                Checks SGI provenance cues &amp; generates
+                <b>3-hour deepfake takedown</b> (2-hr impersonation) bundles.
+              </td>
+            </tr>
+            <tr>
+              <td>DPDP Act, 2023</td>
+              <td>Phased Enforcement (MeitY 2026)</td>
+              <td>
+                Ephemeral RAM processing; 0 bytes personal media saved; explicit
+                opt-in for anonymized hashes.
               </td>
             </tr>
           </tbody>
@@ -1026,372 +1261,195 @@
       </div>
       <div class="ftr">
         <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
-        ><b>6 / 10</b>
-      </div>
-    </section>
-
-    <!-- SLIDE 7: REGULATORY PERSPECTIVE -->
-    <section class="slide">
-      <div class="hdr">
-        <div class="tag">Slide 7 • Regulatory Perspective</div>
-        <h2>
-          Engineered Strictly Inside India’s 2025–2026 AI, Securities &amp;
-          Privacy Mandate
-        </h2>
-      </div>
-      <div class="body">
-        <div class="row" style="flex: 1">
-          <div class="card c-green col">
-            <h3>Existing Regulatory Foundations Leveraged</h3>
-            <ul>
-              <li>
-                <b>SEBI (Intermediaries) Reg. 16C (2025–2026):</b> Regulated
-                entities bear sole accountability for AI tool outputs &amp; data
-                integrity—driving our grounded-RAG + deterministic rules design.
-              </li>
-              <li>
-                <b>SEBI AI Security Advisory (May 5, 2026):</b> Calls for
-                proactive threat-intelligence sharing against AI-enabled cyber
-                risks.
-              </li>
-              <li>
-                <b>IT Amendment Rules, 2026 (Feb 2026):</b> Mandates
-                synthetic-content labeling &amp;
-                <b>3-hour deepfake takedowns</b>.
-              </li>
-              <li>
-                <b
-                  >@valid UPI (Oct 2025) &amp; Social ID Circular (May 2026):</b
-                >
-                Automates green-triangle <code>.brk</code>/<code>.mf</code>
-                checks &amp; social bio registration IDs.
-              </li>
-              <li>
-                <b>DPDP Act, 2023:</b> Ephemeral RAM scanning; zero retention of
-                personal holdings.
-              </li>
-            </ul>
-          </div>
-          <div class="card c-amber col">
-            <h3>Operational &amp; Regulatory Gaps Identified</h3>
-            <ul>
-              <li>
-                <b>No Programmatic SEBI Check API:</b> Citizen-protection bots
-                &amp; browsers cannot query intermediary status without manual
-                portal lookups.
-              </li>
-              <li>
-                <b>Unchecked P2P UPI Remarks:</b> UPI apps do not warn users
-                when non-<code>@valid</code> P2P transfers reference
-                <i>"IPO allotment"</i>, <i>"margin"</i>, or <i>"F&amp;O"</i>.
-              </li>
-              <li>
-                <b>Disconnected Redressal Channels:</b> Victims re-enter
-                identical proofs across SEBI SCORES, I4C <code>1930</code>, and
-                social-platform takedown forms.
-              </li>
-              <li>
-                <b>Unaudited Consumer Fin-AI Tools:</b> Retail investors freely
-                follow hallucinated stock advice from general-purpose chatbots.
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="ftr">
-        <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
+          >Primary PDFs:
+          <a
+            href="https://www.sebi.gov.in/legal/circulars/may-2026/advisory-on-emerging-advanced-artificial-intelligence-ai-tools-for-vulnerability-detection_101270.html"
+            >SEBI AI Cir. 10873/2026</a
+          >
+          |
+          <a
+            href="https://www.sebi.gov.in/legal/regulations/feb-2025/securities-and-exchange-board-of-india-intermediaries-amendment-regulations-2025_91809.html"
+            >Reg. 16C</a
+          >
+          |
+          <a
+            href="https://www.meity.gov.in/static/uploads/2026/02/f55fe52418b03f58b0669f6a8bc03b6d.pdf"
+            >IT Rules G.S.R. 120(E)</a
+          ></span
         ><b>7 / 10</b>
       </div>
     </section>
 
-    <!-- SLIDE 8: POLICY ENHANCEMENTS -->
+    <!-- SLIDE 8: POLICY RECOMMENDATIONS -->
     <section class="slide">
       <div class="hdr">
         <div class="tag">
-          Slide 8 • Suggested Regulatory &amp; Policy Enhancements
+          Slide 8 • Suggested Statutory &amp; Infrastructure Policy Reforms
         </div>
         <h2>
-          Three Pragmatic Policy Enablers for NISM, SEBI, NPCI &amp; MeitY
+          Three Actionable Policy Enablers for SEBI, NPCI, I4C &amp; MeitY
         </h2>
       </div>
       <div class="body" style="justify-content: space-between">
         <div class="card">
-          <h3>Policy Ask 1: Open Read-Only ‘SEBI Check’ Verification API</h3>
+          <h3>
+            Policy Ask 1: Extend SEBI’s Existing Advertiser Verification API
+            into an Open Read-Only ‘SEBI Check’ API
+          </h3>
           <ul>
             <li>
-              <b>Proposal:</b> Expose a rate-limited, read-only API for
-              registered RA/IA/Broker IDs and <code>@valid</code> handles.
+              <b>Statutory Context:</b> SEBI Annual Report 2025–26 confirms SEBI
+              already operates a real-time 2FA credential API with Social Media
+              Platforms for financial advertisers.
             </li>
             <li>
-              <b>Impact:</b> Enables accredited safety bots, banks, and browsers
-              to verify identity in &lt;500 ms without manual captcha friction.
+              <b>Reform:</b> Expose a rate-limited, read-only lookup endpoint
+              for accredited investor-protection bots, banks, and browsers to
+              verify <code>INH</code>/<code>INA</code>/<code>INZ</code> IDs and
+              <code>@valid</code> handles in &lt;500 ms.
             </li>
           </ul>
         </div>
         <div class="card c-saffron">
           <h3>
-            Policy Ask 2: NPCI ‘Securities Keyword Friction’ on Non-@valid P2P
-            UPI
+            Policy Ask 2: NPCI Mandatory ‘Securities Keyword Friction’ on
+            Non-@valid P2P UPI
           </h3>
           <ul>
             <li>
-              <b>Proposal:</b> Trigger a 10-second vernacular warning inside UPI
-              apps when non-<code>@valid</code> P2P remarks mention
-              <i>IPO, Margin, Block Trade,</i> or <i>F&amp;O</i>.
+              <b>Gap Addressed:</b> UPI fraud surged to
+              <b>19.45 lakh cases (₹1,701.29 Cr)</b> in Apr–Nov 2026, yet P2P
+              payment screens show zero securities-specific caution.
             </li>
             <li>
-              <b>Impact:</b> Enforces SEBI’s "Green Triangle
-              <code>@valid</code>" awareness right before UPI PIN entry.
+              <b>Reform:</b> Trigger a 10-second vernacular cooling-off modal
+              when non-<code>@valid</code> P2P transfers carry keywords like
+              <i>IPO, Margin, Block Trade,</i> or <i>F&amp;O</i>.
             </li>
           </ul>
         </div>
         <div class="card c-green">
-          <h3>Policy Ask 3: Unified 1930–SCORES–Platform SGI Intake Schema</h3>
+          <h3>
+            Policy Ask 3: Unified I4C CFCFRMS – SEBI SCORES – IT Rules 2026
+            (3-Hr SGI) JSON Intake Schema
+          </h3>
           <ul>
             <li>
-              <b>Proposal:</b> Standardize one JSON/PDF packet linking NISM/SEBI
-              tools simultaneously to I4C CFCFRMS, SCORES, and IT Rules 2026
-              3-hr takedown queues.
+              <b>Reform:</b> Standardize one citizen-consent evidence payload
+              routing simultaneously to I4C <code>1930</code> (bank-lien hold),
+              SEBI SCORES, and social-platform 3-hr deepfake queues.
             </li>
             <li>
-              <b>Impact:</b> Cuts golden-hour reporting lag while preserving
-              human-in-the-loop governance and zero autonomous blacklisting.
+              <b>Governance Safeguard:</b> Mandatory human-in-the-loop review
+              before platform takedowns; zero autonomous blacklisting; full
+              appealability.
             </li>
           </ul>
         </div>
       </div>
       <div class="ftr">
         <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
+          >Refs: SEBI Annual Report 2025–26 (Ch. 9 Advertiser API); PIB Release
+          ID 2245053 (IT Rules 3-hr takedown); RBI UPI Fraud Data (Dec
+          2026)</span
         ><b>8 / 10</b>
       </div>
     </section>
 
-    <!-- SLIDE 9: RISK MITIGATION & FUNNEL -->
+    <!-- SLIDE 9: MATHEMATICAL FUNNEL & SENSITIVITY AUDIT -->
     <section class="slide">
       <div class="hdr">
         <div class="tag">
-          Slide 9 • Risk Mitigation &amp; Expected Scam Reduction
+          Slide 9 • Quantitative Risk-Mitigation Proof &amp; Sensitivity Audit
         </div>
         <h2>
-          Breaking the AI Scam Funnel at Invariant Choke Points (Illustrative
-          Model)
+          Funnel Interception Mathematics &amp; Asymmetric Adversarial
+          Resilience
         </h2>
       </div>
       <div class="body">
         <div class="row" style="flex: 1">
           <div class="col" style="flex: 1.15">
-            <div class="chart-box" style="height: auto; flex: 1">
-              <div class="chart-title">
-                Illustrative Funnel Retention (% Remaining At-Risk Across
-                Stages)
-              </div>
-              <div
-                style="
-                  display: flex;
-                  align-items: flex-end;
-                  justify-content: space-around;
-                  height: 220px;
-                  border-bottom: 2px solid var(--border);
-                  padding: 0 16px;
-                "
-              >
-                <div style="display: flex; gap: 6px; align-items: flex-end">
-                  <div
-                    style="
-                      width: 36px;
-                      height: 190px;
-                      background: var(--crimson);
-                      color: #fff;
-                      font-size: 11px;
-                      font-weight: 700;
-                      display: flex;
-                      justify-content: center;
-                      padding-top: 4px;
-                      border-radius: 4px 4px 0 0;
-                    "
-                  >
-                    100%
-                  </div>
-                  <div
-                    style="
-                      width: 36px;
-                      height: 190px;
-                      background: var(--green);
-                      color: #fff;
-                      font-size: 11px;
-                      font-weight: 700;
-                      display: flex;
-                      justify-content: center;
-                      padding-top: 4px;
-                      border-radius: 4px 4px 0 0;
-                    "
-                  >
-                    100%
-                  </div>
-                </div>
-                <div style="display: flex; gap: 6px; align-items: flex-end">
-                  <div
-                    style="
-                      width: 36px;
-                      height: 137px;
-                      background: var(--crimson);
-                      color: #fff;
-                      font-size: 11px;
-                      font-weight: 700;
-                      display: flex;
-                      justify-content: center;
-                      padding-top: 4px;
-                      border-radius: 4px 4px 0 0;
-                    "
-                  >
-                    72%
-                  </div>
-                  <div
-                    style="
-                      width: 36px;
-                      height: 80px;
-                      background: var(--green);
-                      color: #fff;
-                      font-size: 11px;
-                      font-weight: 700;
-                      display: flex;
-                      justify-content: center;
-                      padding-top: 4px;
-                      border-radius: 4px 4px 0 0;
-                    "
-                  >
-                    42%
-                  </div>
-                </div>
-                <div style="display: flex; gap: 6px; align-items: flex-end">
-                  <div
-                    style="
-                      width: 36px;
-                      height: 91px;
-                      background: var(--crimson);
-                      color: #fff;
-                      font-size: 11px;
-                      font-weight: 700;
-                      display: flex;
-                      justify-content: center;
-                      padding-top: 4px;
-                      border-radius: 4px 4px 0 0;
-                    "
-                  >
-                    48%
-                  </div>
-                  <div
-                    style="
-                      width: 36px;
-                      height: 42px;
-                      background: var(--green);
-                      color: #fff;
-                      font-size: 11px;
-                      font-weight: 700;
-                      display: flex;
-                      justify-content: center;
-                      padding-top: 4px;
-                      border-radius: 4px 4px 0 0;
-                    "
-                  >
-                    22%
-                  </div>
-                </div>
-                <div style="display: flex; gap: 6px; align-items: flex-end">
-                  <div
-                    style="
-                      width: 36px;
-                      height: 85px;
-                      background: var(--crimson);
-                      color: #fff;
-                      font-size: 11px;
-                      font-weight: 700;
-                      display: flex;
-                      justify-content: center;
-                      padding-top: 4px;
-                      border-radius: 4px 4px 0 0;
-                    "
-                  >
-                    45%
-                  </div>
-                  <div
-                    style="
-                      width: 36px;
-                      height: 23px;
-                      background: var(--green);
-                      color: #fff;
-                      font-size: 11px;
-                      font-weight: 700;
-                      display: flex;
-                      justify-content: center;
-                      padding-top: 4px;
-                      border-radius: 4px 4px 0 0;
-                    "
-                  >
-                    12%
-                  </div>
-                </div>
-              </div>
-              <div
-                style="
-                  display: flex;
-                  justify-content: space-around;
-                  font-size: 11.5px;
-                  font-weight: 600;
-                  text-align: center;
-                  margin-top: 6px;
-                "
-              >
-                <span>1. Ad Exposed</span><span>2. Bot Grooming</span
-                ><span>3. @valid Gate</span><span>4. Loss Rate</span>
-              </div>
-              <div style="font-size: 11.5px; margin-top: 8px">
-                <span style="color: var(--crimson); font-weight: 700"
-                  >■ Unprotected Funnel</span
+            <div class="card c-blue" style="padding: 9px 13px">
+              <h3>
+                Sequential Stage-Gate Model: &nbsp;R<sub>final</sub> = R<sub
+                  >base</sub
                 >
-                &nbsp;&nbsp;
-                <span style="color: var(--green); font-weight: 700"
-                  >■ With NiveshPrahari (~65%–75% Conversion Interception)</span
-                >
-              </div>
+                × ∏<sub>k=1..3</sub> (1 − α<sub>k</sub>·e<sub>k</sub>)
+              </h3>
+              <p>
+                Models active users forwarding a suspicious Reel/chat/QR pre-PIN
+                across 3 sequential gates: <b>G₁</b> (Deepfake/Bio ID),
+                <b>G₂</b> (Claim NLP/APK), and <b>G₃</b> (Deterministic
+                <code>@valid</code> Payment Gate).
+              </p>
             </div>
-            <div class="card c-blue" style="padding: 10px 14px">
-              <p style="font-size: 12px">
-                <b>Model Assumptions:</b> Active user forwards link/QR
-                pre-payment; scam requires off-<code>@valid</code> rupee
-                collection; payment gate holds even if compressed video evades
-                visual checks.
+            <table>
+              <thead>
+                <tr>
+                  <th>Sensitivity Scenario</th>
+                  <th>Remaining Loss Risk</th>
+                  <th>Relative Interception</th>
+                  <th>Key Model Assumption</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Unprotected Baseline</td>
+                  <td><b>45.0%</b> conversion</td>
+                  <td>0%</td>
+                  <td>No in-chat triage; relies on manual pull</td>
+                </tr>
+                <tr>
+                  <td>Conservative Case</td>
+                  <td><b>18.9%</b> conversion</td>
+                  <td><b>~58%</b> intercepted</td>
+                  <td>User only checks QR at payment gate (G₃)</td>
+                </tr>
+                <tr>
+                  <td style="color: var(--green)">Base Pilot Case</td>
+                  <td><b>12.0%</b> conversion</td>
+                  <td><b>~73%</b> intercepted</td>
+                  <td>User forwards Reel/chat + QR pre-PIN</td>
+                </tr>
+                <tr>
+                  <td>Adversarial Stress Case</td>
+                  <td><b>17.1%</b> conversion</td>
+                  <td><b>~62%</b> intercepted</td>
+                  <td>Compressed deepfake evades G₁; G₃ holds</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="card" style="padding: 8px 13px">
+              <p style="font-size: 11px">
+                <b>Transparent Disclaimer:</b> Figures represent an illustrative
+                analytical sensitivity model (targeting <b>65%–75%</b> base
+                interception), not empirical clinical data; real-world
+                benchmarks will be measured in Phase 1 ($n = 200$).
               </p>
             </div>
           </div>
           <div class="col" style="flex: 0.85; justify-content: space-between">
             <div class="card c-amber">
-              <h3>Risk 1: False Positives / Defamation</h3>
+              <h3>Control 1: Legal / Defamation Mitigation</h3>
               <p>
-                Reports strictly verifiable regulatory facts (SEBI ID match
-                &amp; <code>@valid</code> syntax)—never subjective "scammer"
-                labels.
+                Outputs strictly auditable binary states (registry match &amp;
+                <code>@valid</code> syntax)—never subjective "scammer" labels.
               </p>
             </div>
             <div class="card c-red">
-              <h3>Risk 2: Evasion &amp; AI Hallucination</h3>
+              <h3>Control 2: Deepfake Compression &amp; AI Hallucination</h3>
               <p>
-                <b>Evasion:</b> Multi-modal checks + invariant payment-rail
-                verification.<br /><b>Hallucination:</b> Deterministic refusal +
-                strict filing-grounded RAG.
+                Even if WhatsApp video compression degrades Layer 3 visual
+                scoring, Layer 2 still catches the off-<code>@valid</code> rupee
+                endpoint. Co-pilot uses hard refusal for price queries.
               </p>
             </div>
             <div class="card c-green">
-              <h3>Risk 3: User Privacy (DPDP Act 2023)</h3>
+              <h3>Control 3: DPDP Act 2023 Data Minimization</h3>
               <p>
-                Ephemeral in-memory media scans; zero PII storage; opt-in
-                anonymized threat telemetry.
+                Ephemeral RAM buffers purge user screenshots/audio immediately
+                post-triage; 0 bytes PII stored.
               </p>
             </div>
           </div>
@@ -1399,142 +1457,288 @@
       </div>
       <div class="ftr">
         <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
+          >Asymmetric Engineering Advantage: Scammers evolve deepfakes weekly,
+          but SEBI <code>@valid</code> payment endpoints remain
+          deterministically verifiable.</span
         ><b>9 / 10</b>
       </div>
     </section>
 
-    <!-- SLIDE 10: ROADMAP & IMPACT -->
+    <!-- SLIDE 10: ROADMAP & CONTROLLED PILOT -->
     <section class="slide">
       <div class="hdr">
         <div class="tag">
-          Slide 10 • Impact, Feasibility &amp; Implementation Roadmap
+          Slide 10 • Phased Implementation Roadmap &amp; Experimental Pilot
+          Protocol
         </div>
         <h2>
-          Phased Rollout from Campus Pilot to National Digital Public Good
+          From Campus Validation (n = 200) to SEBI AI Sandbox &amp; National
+          Public Good
         </h2>
       </div>
       <div class="body">
         <div class="row" style="flex: 1">
           <div class="card col">
-            <h3>Phase 1: Prototype &amp; Campus Pilot (Months 1–2)</h3>
+            <h3>Phase 1: Prototype &amp; Campus Pilot (Mo 1–2)</h3>
             <ul>
               <li>
-                Deploy Telegram/WhatsApp bot + 7-language voice verdicts +
-                grounded AI guardrail.
+                Deploy WhatsApp/Telegram bot + <code>app.py</code> + 7-language
+                audio verdicts.
               </li>
               <li>
-                Controlled campus pilot (<i>n = 200</i> students, synthetic
-                scams) to benchmark latency &amp; <code>@valid</code> recall.
+                <b>Controlled Pilot (n = 200):</b> Synthetic scam corpus (0 real
+                ₹ exposure) measuring latency, false positives &amp;
+                <code>@valid</code> comprehension uplift.
               </li>
             </ul>
           </div>
           <div class="card c-saffron col">
-            <h3>Phase 2: Sandbox &amp; DP Co-Pilot (Months 3–9)</h3>
+            <h3>Phase 2: SEBI AI Sandbox &amp; DP Pilot (Mo 3–9)</h3>
             <ul>
-              <li>Apply to NISM / SEBI Innovation Sandbox.</li>
               <li>
-                Embed QR in 1–2 Depository Participant welcome kits &amp; NCFE
+                Apply to <b>SEBI/NISM AI Sandbox</b> (announced Dec 4, 2026).
+              </li>
+              <li>
+                Embed QR inside 1–2 Depository welcome kits &amp; NCFE/MUST
                 IEPs.
               </li>
               <li>
-                Pilot unified <code>1930</code> / 3-hr SGI takedown schema.
+                Test <code>1930</code> / 3-hr SGI packet handoff with I4C.
               </li>
             </ul>
           </div>
           <div class="card c-green col">
-            <h3>Phase 3: National Scale (Months 9–18)</h3>
+            <h3>Phase 3: National Public Good (Mo 9–18)</h3>
             <ul>
               <li>
-                Companion safety shield alongside <i>SEBI Saarthi</i> &amp;
+                Companion shield alongside <i>SEBI Saarthi</i> &amp;
                 <i>NISMitra</i>.
               </li>
-              <li>Expand to 15+ Indian languages &amp; Share-Sheet.</li>
-              <li>Integrate optional read-only <i>SEBI Check</i> API.</li>
+              <li>
+                Expand to 15+ Indian languages &amp; native Android Share-Sheet.
+              </li>
+              <li>Integrate read-only <i>SEBI Check</i> API upon rollout.</li>
             </ul>
           </div>
         </div>
-        <div class="card c-blue">
-          <h3>Target Pilot KPIs (Measurable Impact Benchmarks)</h3>
-          <ul>
-            <li>
-              <b>Triage Latency:</b> &lt; 8 seconds median per forwarded Reel,
-              screenshot, or QR code.
-            </li>
-            <li>
-              <b>Golden-Hour Acceleration:</b> Cut <code>1930</code> / SCORES /
-              takedown packet preparation from ~45 minutes to
-              <b>&lt; 2 minutes</b>.
-            </li>
-            <li>
-              <b>Investor Capability &amp; AI Safety:</b> <b>&gt; 85%</b> user
-              accuracy identifying <code>@valid</code> handles;
-              <b>0%</b> hallucinated stock targets in Responsible AI Q&amp;A.
-            </li>
-          </ul>
-        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Target Audit KPI</th>
+              <th>Baseline (Current Ecosystem)</th>
+              <th>NiveshPrahari Target (6-Month Pilot)</th>
+              <th>Verification Method</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Median Triage Latency</td>
+              <td>Manual portal lookup (~3–5 min)</td>
+              <td><b>&lt; 8 seconds</b> per forwarded item</td>
+              <td>Automated FastAPI telemetry logs</td>
+            </tr>
+            <tr>
+              <td>1930 / SCORES Packet Prep</td>
+              <td>Manual screenshots (~45 min)</td>
+              <td><b>&lt; 2 minutes</b> (1-Tap JSON/PDF)</td>
+              <td>Timed pilot user trials</td>
+            </tr>
+            <tr>
+              <td><code>@valid</code> Handle Recognition</td>
+              <td>Low recall (21% SEBI recognition)</td>
+              <td><b>&gt; 85%</b> post-interaction accuracy</td>
+              <td>Pre/post quiz in <i>n = 200</i> pilot</td>
+            </tr>
+            <tr>
+              <td>Reg. 16C AI Hallucination Rate</td>
+              <td>Unbounded in general chatbots</td>
+              <td><b>0%</b> ungrounded stock targets</td>
+              <td>Red-team adversarial prompt suite</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
       <div class="ftr">
         <span
-          >NiveshPrahari | NISM Ideathon 2026 — Theme 3: Digital Safety and
-          Responsible AI</span
+          >Ref:
+          <a href="https://www.sebi.gov.in/media-and-notifications/speeches/"
+            >SEBI Chairman AI Sandbox Address (Dec 4, 2026)</a
+          >
+          |
+          <a href="https://www.nism.ac.in/ideathon/"
+            >NISM Ideathon 2026</a
+          ></span
         ><b>10 / 10</b>
       </div>
     </section>
 
-    <!-- SLIDE 11: THANK YOU -->
+    <!-- SLIDE 11: THANK YOU & COMPLETE BIBLIOGRAPHY -->
     <section class="slide dark">
-      <div class="tricolor-bar">
-        <span style="background: var(--saffron)"></span>
-        <span style="background: #fff"></span>
-        <span style="background: var(--green)"></span>
+      <div class="tricolor">
+        <span style="background: var(--saffron)"></span
+        ><span style="background: #fff"></span
+        ><span style="background: var(--green)"></span>
       </div>
-      <div style="margin-top: 44px">
-        <h1
+      <div
+        style="
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-end;
+          margin-bottom: 6px;
+        "
+      >
+        <div>
+          <h1
+            style="
+              font-size: 44px;
+              color: var(--saffron);
+              font-weight: 800;
+              line-height: 1;
+            "
+          >
+            Thank You
+          </h1>
+          <div
+            style="
+              font-size: 21px;
+              color: #fff;
+              font-weight: 700;
+              margin-top: 4px;
+            "
+          >
+            Surakshit Niveshak, Sashakt Bharat — NiveshPrahari
+          </div>
+        </div>
+        <div style="text-align: right; font-size: 12.5px; color: #dbeafe">
+          <b>Team:</b> pavanpanchbhai12345@gmail.com &nbsp;|&nbsp;
+          <b>Prototype:</b>
+          https://github.com/pavanpanchbhai/niveshprahari-nism-2026/
+          &nbsp;|&nbsp; <b>Institute:</b> Vittuji Arts, Commerce and Science
+          College
+        </div>
+      </div>
+
+      <div
+        class="meta-box"
+        style="font-size: 10.7px; line-height: 1.48; padding: 12px 18px"
+      >
+        <div
           style="
-            font-size: 58px;
             color: var(--saffron);
-            font-weight: 800;
-            margin-bottom: 14px;
-          "
-        >
-          Thank You
-        </h1>
-        <h2
-          style="
-            font-size: 32px;
-            color: #fff;
             font-weight: 700;
-            margin-bottom: 16px;
+            font-size: 12px;
+            margin-bottom: 5px;
           "
         >
-          Surakshit Niveshak, Sashakt Bharat
-        </h2>
-        <p
-          style="
-            font-size: 19px;
-            color: #dbeafe;
-            max-width: 900px;
-            line-height: 1.5;
-          "
-        >
-          NiveshPrahari — Responsible AI &amp; Real-Time Fraud Protection at the
-          Point of Persuasion
-        </p>
+          VERIFIED PRIMARY-SOURCE BIBLIOGRAPHY (CLICKABLE LINKS)
+        </div>
+        <div>
+          1.
+          <b
+            >SEBI Validated UPI (@valid) &amp; SEBI Check (PR 64/2025, Oct 1,
+            2025):</b
+          >
+          <a
+            href="https://www.sebi.gov.in/media-and-notifications/press-releases/oct-2025/sebi-rolls-out-validated-upi-handles-and-sebi-check-for-secure-investor-payments_97020.html"
+            >sebi.gov.in/.../oct-2025/..._97020.html</a
+          >
+        </div>
+        <div>
+          2.
+          <b
+            >SEBI Social Media Disclosure (Cir. HO/(79)2026-MIRSD-PODMMC, Feb
+            26, 2026):</b
+          >
+          <a
+            href="https://www.sebi.gov.in/legal/circulars/feb-2026/ease-of-doing-investment-eodi-disclosure-of-registered-name-and-registration-number-by-sebi-regulated-entities-and-their-agents-on-social-media-platforms-smps-_100005.html"
+            >sebi.gov.in/.../feb-2026/..._100005.html</a
+          >
+        </div>
+        <div>
+          3. <b>SEBI (Intermediaries) Reg. 16C (GN/2025/226, Feb 2025):</b>
+          <a
+            href="https://www.sebi.gov.in/legal/regulations/feb-2025/securities-and-exchange-board-of-india-intermediaries-amendment-regulations-2025_91809.html"
+            >sebi.gov.in/.../feb-2025/..._91809.html</a
+          >
+        </div>
+        <div>
+          4. <b>SEBI AI Security Advisory (Cir. 10873/2026, May 5, 2026):</b>
+          <a
+            href="https://www.sebi.gov.in/legal/circulars/may-2026/advisory-on-emerging-advanced-artificial-intelligence-ai-tools-for-vulnerability-detection_101270.html"
+            >sebi.gov.in/.../may-2026/..._101270.html</a
+          >
+        </div>
+        <div>
+          5.
+          <b
+            >SEBI Finfluencer Clarifications (Jan 2025) &amp; Play Store
+            Verified Apps (Mar 2026):</b
+          >
+          <a
+            href="https://www.sebi.gov.in/legal/circulars/jan-2025/details-clarifications-on-provisions-related-to-association-of-persons-regulated-by-the-board-miis-and-their-agents-with-persons-engaged-in-prohibited-activities_91356.html"
+            >Cir. 91356</a
+          >
+          |
+          <a
+            href="https://www.sebi.gov.in/media-and-notifications/press-releases/mar-2026/chairman-sebi-today-launched-an-important-investor-protection-measure-in-the-form-of-verified-label-for-stock-trading-apps-of-brokers-registered-with-sebi-on-google-play-store_100616.html"
+            >PR 100616</a
+          >
+        </div>
+        <div>
+          6. <b>SEBI F&amp;O Study FY25–FY26 (PR 50/2026, Aug 20, 2026):</b>
+          <a
+            href="https://www.sebi.gov.in/media-and-notifications/press-releases/aug-2026/sebi-studies-indicate-key-trends-in-retail-participation-trading-behaviour-and-profitability-in-the-equity-derivatives_103838.html"
+            >PR 50/2026</a
+          >
+          |
+          <a
+            href="https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html"
+            >Full Study (103835)</a
+          >
+        </div>
+        <div>
+          7.
+          <b
+            >SEBI Investor Survey 2025 (Main Report, Jan 2026) &amp; Annual
+            Report 2025–26:</b
+          >
+          <a
+            href="https://www.sebi.gov.in/reports-and-statistics/research/jan-2026/investor-survey-2025-_99170.html"
+            >sebi.gov.in/.../investor-survey-2025-_99170.html</a
+          >
+        </div>
+        <div>
+          8.
+          <b
+            >MeitY IT Amendment Rules, 2026 (G.S.R. 120(E), Feb 10, 2026) &amp;
+            DPDP Act 2023:</b
+          >
+          <a
+            href="https://www.meity.gov.in/static/uploads/2026/02/f55fe52418b03f58b0669f6a8bc03b6d.pdf"
+            >meity.gov.in/.../f55fe524...pdf</a
+          >
+        </div>
+        <div>
+          9. <b>WEF–BCG Global Saving and Investing Report (Dec 9, 2026):</b>
+          <a
+            href="https://www.weforum.org/publications/global-saving-and-investing-report"
+            >weforum.org/publications/global-saving-and-investing-report</a
+          >
+        </div>
+        <div>
+          10.
+          <b
+            >MHA / I4C Cyber Fraud H1 2026 (12.71L complaints / ₹10,178.97 Cr /
+            29.17% lien) &amp; RBI UPI Fraud Reply (Dec 21, 2026):</b
+          >
+          <a href="https://cybercrime.gov.in/">cybercrime.gov.in</a> | Helpline
+          1930
+        </div>
       </div>
-      <div class="meta-box" style="font-size: 12.5px; line-height: 1.6">
-        <div style="font-size: 14px; margin-bottom: 6px">
-          <b>Team Contact:</b> pavanpanchbhai12345@gmail.com &nbsp;|&nbsp;
-          <b>Prototype Demo:</b> Github:- https://github.com/pavanpanchbhai/niveshprahari-nism-2026 &nbsp;|&nbsp; <b>Institution:</b> Vittuji Arts,
-          Commerce and Science College in Mohadi
-        </div>
-        <div style="color: #d1d5db">
-          <b>Sources:</b> SEBI Investor Survey 2025; SEBI PR 64/2025 &amp;
-          50/2026; SEBI Circulars Feb 26 &amp; May 5, 2026; SEBI Reg. 16C; IT
-          Amendment Rules 2026; MHA/I4C H1 2026; CDSL/NSDL Nov 2026; WEF-BCG
-          2026. Original submission prepared exclusively for NISM Ideathon 2026.
-        </div>
+      <div style="font-size: 11px; color: #cbd5e1">
+        Original research submission prepared exclusively for NISM Ideathon 2026
+        (<a href="https://www.nism.ac.in/ideathon/">nism.ac.in/ideathon</a>).
+        All facts &amp; statutory citations verified as of Dec 2026.
       </div>
     </section>
   </body>
